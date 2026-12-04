@@ -1,0 +1,46 @@
+<!--
+  Custom role XML skeleton for SuiteCloud Development Framework (SDF).
+  - File name must be <scriptid>.xml and live in src/Objects/
+  - scriptid: start with "customrole", lowercase + underscores, <= 40 chars
+  - Child elements are alphabetical here; permissions may be in any order
+  - <name> uses a "1|" prefix to control UI sort order; escape & as &amp;
+  - permlevel: NONE | VIEW | CREATE | EDIT | FULL (NONE suppresses an inherited perm)
+  - Remove this comment and any blocks you don't use before deploying.
+  - Some permkeys reject certain levels — run:
+    python3 scripts/role_xml.py check <file>
+-->
+<role scriptid="customrole_example">
+  <centertype>ACCOUNTCENTER</centertype>
+  <!-- coreadminpermission intentionally omitted: some accounts/SDF versions
+       reject the field on validate. Add <coreadminpermission>T</coreadminpermission>
+       here (alphabetically, right after centertype) only if your account accepts it. -->
+  <employeerestriction>NONE</employeerestriction>
+  <employeeselectionunrestricted>F</employeeselectionunrestricted>
+  <isinactive>F</isinactive>
+  <issalesrole>F</issalesrole>
+  <issinglesignononly>F</issinglesignononly>
+  <issupportrole>F</issupportrole>
+  <iswebserviceonlyrole>F</iswebserviceonlyrole>
+  <name>1|Example Role</name>
+  <parentrolescriptid>ACCOUNTANT</parentrolescriptid>
+  <restrictbydevice>F</restrictbydevice>
+  <restricttimeandexpenses>F</restricttimeandexpenses>
+  <tfaduration>0</tfaduration>
+  <tfarequired>OFF</tfarequired>
+  <permissions>
+    <permission>
+      <permkey>TRAN_VENDBILL</permkey>
+      <permlevel>FULL</permlevel>
+    </permission>
+    <permission>
+      <permkey>[scriptid=customrecord_my_record]</permkey>
+      <permlevel>VIEW</permlevel>
+    </permission>
+  </permissions>
+  <recordrestrictions>
+    <recordrestriction>
+      <restriction>OWNONLY</restriction>
+      <segment>DEPARTMENT</segment>
+    </recordrestriction>
+  </recordrestrictions>
+</role>

@@ -1,0 +1,6858 @@
+{
+"note": "Merged permkey list. sources: cli-2025.2 = SuiteCloud CLI 2025.2.1 metadata; oracle-docs = Oracle netsuite-sdf-roles-and-permissions (UPL 1.0); ice = original iCE list; observed = only seen in roles exported from an account.",
+"count": 736,
+"permissions": {
+"ADMI_ACCOUNTING": {
+"names": [
+"Accounting Management",
+"Accounting"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_ACCOUNTINGBOOK": {
+"names": [
+"Accounting Book"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ACCOUNTINGLIST": {
+"names": [
+"Accounting Lists"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_ACCTPERIODS": {
+"names": [
+"Manage Accounting Periods"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_ACCTSETUP": {
+"names": [
+"Set Up Accounting",
+"Accounting Preferences"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_ACH": {
+"names": [
+"Set Up ACH Processing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ADMINDOCSEU": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_ADMINDOCSNA": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_ADMINDOCSOTHER": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_ADVANCED_ORDER_MANAGEMENT": {
+"names": [
+"Advanced Order Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ADVANCED_TEMPLATES": {
+"names": [
+"Advanced PDF/HTML Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ALLOWNONGLCHANGES": {
+"names": [
+"Allow Non G/L Changes"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ALLOW_JS_HTML_UPLOAD": {
+"names": [
+"Allow JS / HTML Uploads",
+"Allow JS / HTML File Uploads"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_ANALYTICS": {
+"names": [
+"Analytics Administrator"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_APPDEFPKG": {
+"names": [
+"App Definitions and Packages"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_APPPUBLISHER": {
+"names": [
+"Application Publishers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_APP_DEPLOYMENT": {
+"names": [
+"SuiteApp Deployment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_AUDITLOGIN": {
+"names": [
+"View Login Audit Trail"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_BACKUPEXPORT": {
+"names": [
+"Backup Your Data"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_BALANCE_TRX_BY_SEGMENTS": {
+"names": [
+"Balance Transactions by Segments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_BANK_CONNECTIVITY_CONFIG": {
+"names": [
+"Bank Connectivity Plug-In Configuration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_BILLINGINFO": {
+"names": [
+"Billing Information"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_BILLPAYSETUP": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_BLCGA": {
+"names": [
+"Balance Location Costing Group Accounts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_BUNDLER": {
+"names": [
+"SuiteBundler",
+"SuiteApp Marketplace"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_BUNDLERAUDITTRAIL": {
+"names": [
+"SuiteBundler Audit Trail"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_BUNDLERMANUP": {
+"names": [
+"SuiteBundler Upgrade Install Base"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CAMPAIGNEMAIL": {
+"names": [
+"Set Up Campaign Email Addresses",
+"Marketing: Send Campaigns"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CAMPAIGNSETUP": {
+"names": [
+"Setup Campaigns",
+"Marketing: Set Up Campaigns"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CASEALERT": {
+"names": [
+"Case Alerts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASEFORM": {
+"names": [
+"Online Case Form"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASEISSUE": {
+"names": [
+"Support Case Issue"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASEORIGIN": {
+"names": [
+"Support Case Origin"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASEPRIORITY": {
+"names": [
+"Support Case Priority"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASERULE": {
+"names": [
+"Support Case Territory Rule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASESTATUS": {
+"names": [
+"Support Case Status"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASETERRITORY": {
+"names": [
+"Support Case Territory"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CASETYPE": {
+"names": [
+"Support Case Type"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CENTERLINK": {
+"names": [
+"Custom Center Link"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CERTIFICATES": {
+"names": [
+"Certificate Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CLASSESTOLOCS": {
+"names": [
+"Convert Classes to Locations"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CLASSSEGMENTMAPPING": {
+"names": [
+"Class Segment Mapping",
+"Class Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CLOSE": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_CLOSEPERIOD": {
+"names": [
+"Lock Transactions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_COMMERCECATEGORY": {
+"names": [
+"Commerce Categories"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_COMMISSIONSETUP": {
+"names": [
+"Commission Feature Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_COMPANY": {
+"names": [
+"Company Information"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CONSOLIDATED": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_CONVERTCLASSES": {
+"names": [
+"Convert Classes to Departments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CONVERTLEAD": {
+"names": [
+"Lead Conversion Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_COPYPROJECTTASK": {
+"names": [
+"Copy Project Tasks"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CREATEJOBSFROMSALESTRANS": {
+"names": [
+"Create Jobs from Sales Transactions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CREATEPEER": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_CREDITCARD": {
+"names": [
+"Credit Card Processing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CRMLIST": {
+"names": [
+"CRM Lists"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CROSSCHARGE": {
+"names": [
+"Manage Cross Charge Automation"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CSP_SETUP": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_CSVIMPORTPREF": {
+"names": [
+"Set Up CSV Preferences"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTADDRESSFORM": {
+"names": [
+"Custom Address Form"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTBODYFIELD": {
+"names": [
+"Custom Body Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTCATEGORY": {
+"names": [
+"Custom Center Categories"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTCENTER": {
+"names": [
+"Custom Centers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTCOLUMNFIELD": {
+"names": [
+"Custom Column Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTEMAILLAYOUT": {
+"names": [
+"Custom HTML Layouts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTENTITYFIELD": {
+"names": [
+"Custom Entity Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTENTRYFORM": {
+"names": [
+"Custom Entry Forms"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTEVENTFIELD": {
+"names": [
+"Custom Event Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTFIELD": {
+"names": [
+"Custom Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTFIELDTAB": {
+"names": [
+"Custom Subtabs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTFORM": {
+"names": [
+"Custom Transaction Forms",
+"Custom Forms"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTITEMFIELD": {
+"names": [
+"Custom Item Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTITEMNUMBERFIELD": {
+"names": [
+"Custom Item Number Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTLAYOUT": {
+"names": [
+"Custom PDF Layouts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTLIST": {
+"names": [
+"Custom Lists"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTOMERFORM": {
+"names": [
+"Online Customer Form",
+"Customer Form"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTOMERRULE": {
+"names": [
+"Sales Territory Rule",
+"Customer Rules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTOMER_SEGMENTS": {
+"names": [
+"Customer Segments Manager"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTOMIZEDFIELDLEVELHELP": {
+"names": [
+"Customize Field Level Help"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTOMSCRIPT": {
+"names": [
+"SuiteScript",
+"Custom Scripts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTOMSUBLIST": {
+"names": [
+"Custom Sublists"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTOTHERFIELD": {
+"names": [
+"Other Custom Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTPAGE": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_CUSTRECORD": {
+"names": [
+"Custom Record Types",
+"Custom Records"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_CUSTRECORDFORM": {
+"names": [
+"Online Custom Record Form"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTSECTION": {
+"names": [
+"Custom Center Tabs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTTASKS": {
+"names": [
+"Custom Center Links"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTTRANFIELD": {
+"names": [
+"Custom Transaction Fields"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_CUSTTRANSACTION": {
+"names": [
+"Custom Transaction Types"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_DELETEDRECORD": {
+"names": [
+"Deleted Records"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_DEPTSEGMENTMAPPING": {
+"names": [
+"Department Segment Mapping",
+"Department Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_DEVICE_ID": {
+"names": [
+"Device ID Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_DIRECTINVOICEPAYMENTSETUP": {
+"names": [
+"Direct Invoice Payment Setup"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"ADMI_DISPLAY_RECOMMENDATIONS": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"ADMI_DOMAINS": {
+"names": [
+"Set Up Domains"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_DUPLICATESETUP": {
+"names": [
+"Duplicate Detection Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_EMAILPWD": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_EMPLCATEGORY": {
+"names": [
+"Publish Employee List"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_EMPLOYEECENTERPUBLISHING": {
+"names": [
+"Employee Center Publishing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_EMPLOYEELIST": {
+"names": [
+"Other Lists",
+"Employee Lists"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_EMPLOYEE_EXPENSE_SOURCE": {
+"names": [
+"Employee Expense Sources"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"ADMI_ENABLEFEATURES": {
+"names": [
+"Enable Features"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ENTITYACCOUNTMAPPING": {
+"names": [
+"Entity Account Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ENTITYSTATUS": {
+"names": [
+"Customer Status",
+"Set Up Customer/Vendor Statuses"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_ESCALATIONRULE": {
+"names": [
+"Escalation Assignment Rule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ESCALATIONTERRITORY": {
+"names": [
+"Escalation Assignment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_EXPENSEREPORTPOLICY": {
+"names": [
+"Expense Report Policies"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_EXPORTIIF": {
+"names": [
+"Export as IIF"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_FFTEXCEPTIONREASON": {
+"names": [
+"Fulfillment Exception Reason"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_FINANCIALINSTITUTION": {
+"names": [
+"Financial Institution Records"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_FINCHARGEPREF": {
+"names": [
+"Finance Charge Preferences"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_GAINLOSSACCTMAPPING": {
+"names": [
+"Foreign Currency Variance Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_GLOBALACCOUNTMAPPING": {
+"names": [
+"Global Account Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_HTMLFORMULA": {
+"names": [
+"Create HTML Formulas in Search"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"ADMI_IMPORTCSVFILE": {
+"names": [
+"Import CSV File"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_IMPORTDEFAULT": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_IMPORTOVERRIDESSTRIG": {
+"names": [
+"Control SuiteScript and Workflow Triggers per CSV Import"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_IMPORTXML": {
+"names": [
+"Set Up ADP Payroll"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_INTEGRAPP": {
+"names": [
+"Integration Application"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ISSUEOBFUSCATEMASSUPDATE": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_ISSUESETUP": {
+"names": [
+"Issue Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ISSUESHOWSTOPPER": {
+"names": [
+"Mark Issue As Showstopper"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ITEMACCOUNTMAPPING": {
+"names": [
+"Item Account Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_KERNEL": {
+"names": [
+"Core Administration Permissions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_KEYS": {
+"names": [
+"Key Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_KNOWLEDGEBASE": {
+"names": [
+"Publish Knowledge Base"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_KPIREPORT": {
+"names": [
+"KPI Scorecards",
+"KPI Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_LOCATIONCOSTINGGROUP": {
+"names": [
+"Location Costing Group"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_LOCSEGMENTMAPPING": {
+"names": [
+"Location Segment Mapping",
+"Location Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_LOGIN_OAUTH": {
+"names": [
+"Log In using OAuth 2.0 Access Tokens",
+"Access Token-Based Authentication"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_LOGIN_OAUTH2": {
+"names": [
+"Log In using OAuth 2.0 Access Tokens"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGECUSTOMSEGMENTS": {
+"names": [
+"Custom Segments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGEPERMISSIONS": {
+"names": [
+"Manage Custom Permissions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGEROLES": {
+"names": [
+"Bulk Manage Roles"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGEUSERS": {
+"names": [
+"Manage Users"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGE_OAUTH2": {
+"names": [
+"OAuth 2.0 Authorized Applications Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGE_OAUTH_TOKENS": {
+"names": [
+"Access Token Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGE_OWN_OAUTH_TOKENS": {
+"names": [
+"User Access Tokens"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANAGE_RESTRICTIONS": {
+"names": [
+"Manage Custom Restrictions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MANUFACTURING": {
+"names": [
+"Manufacturing Preferences",
+"Manufacturing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_MCP_SERVER": {
+"names": [
+"MCP Server Connection"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"ADMI_MHLEVEL": {
+"names": [
+"Merchandise Hierarchy Level"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MHNODE": {
+"names": [
+"Merchandise Hierarchy Node"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MHVERSION": {
+"names": [
+"Merchandise Hierarchy Version"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MIGRATEREVARRNGANDPLAN": {
+"names": [
+"Migrate Revenue Arrangements and Plans"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_MOBILE_ACCESS": {
+"names": [
+"Mobile Device Access",
+"Mobile Access"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_NSASOIDCPROVIDER": {
+"names": [
+"OIDC Provider Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_NUMBERING": {
+"names": [
+"Auto-Generated Numbers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_OIDC": {
+"names": [
+"OpenID Connect Single Sign-On"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_OIDCSETUP": {
+"names": [
+"Set Up OpenID Connect Single Sign-On"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_OPENIDSSO": {
+"names": [
+"OpenID Single Sign-on"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_OPENIDSSOSETUP": {
+"names": [
+"Set Up OpenID Single Sign-on"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_ORDERALLOCATIONSTRATEGY": {
+"names": [
+"Order Allocation Strategy"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_ORDERPROMISING": {
+"names": [
+"Order Promising"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_OUTLOOKINTEGRATION": {
+"names": [
+"Outlook Integration 2.0"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_OUTLOOKINTEGRATION_V3": {
+"names": [
+"Outlook Integration 3.0"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PARTNERCONTRIBUTION": {
+"names": [
+"Partner Contribution"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PAYMENT_LINK_SETUP": {
+"names": [
+"Set Up Payment Link"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"ADMI_PAYROLL": {
+"names": [
+"Set Up Payroll"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PENDINGBOOKJOURNAL": {
+"names": [
+"Allow Pending Book Journal Entry"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PERIODCLOSING": {
+"names": [
+"Period Closing Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PERIODOVERRIDE": {
+"names": [
+"Override Period Restrictions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PI_REMOVAL_CREATE": {
+"names": [
+"Remove Personal Information Create",
+"PII Removal"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_PI_REMOVAL_RUN": {
+"names": [
+"Remove Personal Information Run"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PROJECTTEMPLATE": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_PROJECT_ACCOUNTING_SETUP": {
+"names": [
+"Project Profitability Setup",
+"Project Profitability"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PROMPTS": {
+"names": [
+"Prompts"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"ADMI_PROVISION": {
+"names": [
+"Provisioning"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_PROVSN_NEW_TSTDRV": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_PROVSN_QA": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_PROVSN_TSTDRV": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_RECORDS_CATALOG": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"ADMI_RECSYS": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"ADMI_REMINDERS": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_REPOGROUPS": {
+"names": [
+"Financial Statement Sections"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_REPOLAYOUTS": {
+"names": [
+"Financial Statement Layouts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_RESTWEBSERVICES": {
+"names": [
+"REST Web Services"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_REVIEW_CUSTOM_GL_RUNS": {
+"names": [
+"Review Custom GL plug-in executions",
+"Review Custom GL Plug-In Runs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_SAC_READALL": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_SALESCHANNEL": {
+"names": [
+"Sales Channel"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_SALESTERRITORY": {
+"names": [
+"Sales Territory"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SAMLSSO": {
+"names": [
+"SAML Single Sign-on"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SAMLSSOSETUP": {
+"names": [
+"Set Up SAML Single Sign-on"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SAVEDASHBOARD": {
+"names": [
+"Publish Dashboards"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_SECRETS": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_SETUPCOMPANY": {
+"names": [
+"Set Up Company"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_SETUPIMAGERESIZE": {
+"names": [
+"Set Up Image Resizing",
+"Set Up Images Resizing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_SETUPYEARSTATUS": {
+"names": [
+"Set Up Year Status"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SFASETUP": {
+"names": [
+"Sales Force Automation Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SITEMANAGEMENT": {
+"names": [
+"Website Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SNAPSHOTS": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_SS_NLCORP": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_SS_SCHEDULING": {
+"names": [
+"SuiteScript Scheduling"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_STATETAXIMPORT": {
+"names": [
+"Import State Sales Tax"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_STORESEARCH": {
+"names": [
+"Site Search"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_STORESETUP": {
+"names": [
+"Set Up Website"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUBLIST": {
+"names": [
+"Custom Sublist"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUBSIDIARYHIERARCHYMOD": {
+"names": [
+"Subsidiary Hierarchy Modification"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUBSIDIARYSETTINGSMANAGER": {
+"names": [
+"Subsidiary Settings Manager"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUITEANALYTICSCONNECT": {
+"names": [
+"SuiteAnalytics Connect"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUITEAPP_MANAGEMENT": {
+"names": [
+"SuiteApp Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUITECOMMERCEANALYTICS": {
+"names": [
+"SuiteCommerce Analytics"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUITESIGNON": {
+"names": [
+"SuiteSignOn"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUITE_OAX_CONNECTOR": {
+"names": [
+"NSAW Connector Administrator",
+"OAX Connector Administrator"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUPPLYALLOCATIONSETUP": {
+"names": [
+"Supply Allocation Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SUPPORTSETUP": {
+"names": [
+"Support Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_SWAPPRICES": {
+"names": [
+"Swap Prices Between Price Levels"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TAXMIGRATION": {
+"names": [
+"SuiteTax Migration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TAXPERIODS": {
+"names": [
+"Manage Tax Reporting Periods",
+"Manage Tax Periods"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_TEAMSELLINGCONTRIBUTION": {
+"names": [
+"Team Selling Contribution"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TELEPHONY_SETUP": {
+"names": [
+"Telephony Integration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TEXTENHANCE": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"ADMI_TIMEMODIFICATION": {
+"names": [
+"Bulk Time Entry Modification"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TRANSITEMTXT": {
+"names": [
+"Translation"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TRANSLATION": {
+"names": [
+"Manage Translation"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TRAN_ACCOUNTING_RULES": {
+"names": [
+"Transaction Accounting Rules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TSTDRV_MASTER": {
+"names": [
+"Testdrive Masters"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TWOFACTORAUTH": {
+"names": [
+"Two-Factor Authentication"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TWOFACTORAUTHBASE": {
+"names": [
+"Two-Factor Authentication base"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_TYPE": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_UNCATSITEITEMS": {
+"names": [
+"Uncategorized Presentation Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_UNLOCKEDTIMEPERIOD": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_UPDATEPRICES": {
+"names": [
+"Update Prices"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_UPSELLSETUP": {
+"names": [
+"Upsell Setup"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_USER": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_USERPREF": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_VICARIOUS_EMAILS": {
+"names": [
+"Vicarious Emails"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_VIEWACHACCOUNT": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_VIEWCREDITCARDS": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_VIEW_GENERAL_TOKENS": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"ADMI_VIEW_PAYMENT_CARD_TOKENS": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"ADMI_WEBSERVICES": {
+"names": [
+"SOAP Web Services",
+"Web Services",
+"Web Services (SOAP)"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"ADMI_WEBSERVICESLOG": {
+"names": [
+"View SOAP Web Services Logs",
+"View Web Services Logs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_WEBSERVICESOVERRIDESSTRIG": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"ADMI_WEBSERVICESSETUP": {
+"names": [
+"Set Up SOAP Web Services",
+"Set Up Web Services"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_WORKFLOW": {
+"names": [
+"Workflow"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"ADMI_XMLADPSETUP": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"EDIT_FISCALCALENDAR": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"GRAP_AP": {
+"names": [
+"Accounts Payable Graph"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"GRAP_AR": {
+"names": [
+"Accounts Receivable Graph"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"GRAP_EXP": {
+"names": [
+"Expense Graph"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"GRAP_INC": {
+"names": [
+"Income Graph"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"GRAP_NETWORTH": {
+"names": [
+"Net Worth Graph"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_ACCOUNT": {
+"names": [
+"Accounts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_ACH": {
+"names": [
+"Automated Clearing House"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ADDRESS": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"LIST_ALLGOVERNMENTISSUEDIDS": {
+"names": [
+"Advanced Government-Issued IDs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ALLOCSCHEDULE": {
+"names": [
+"Allocation Schedules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_AMORTIZATION": {
+"names": [
+"Amortization Schedules",
+"Amortization"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_AUDITTRAIL": {
+"names": [
+"Audit Trail"
+],
+"sources": [
+"ice"
+]
+},
+"LIST_BASICGOVERNMENTISSUEDIDS": {
+"names": [
+"Basic Government-Issued IDs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_BIG_SEARCH": {
+"names": [
+"Persist Search"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_BILLCAPTURE": {
+"names": [
+"Scanned Vendor Bills"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_BILLINBOUNDSHIPMENT": {
+"names": [
+"Bill Inbound Shipment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_BILLINGSCHEDULE": {
+"names": [
+"Billing Schedules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_BILLOFDISTRIBUTION": {
+"names": [
+"Bill Of Distribution",
+"Bill of Distribution"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_BILLOFMATERIALSINQUIRY": {
+"names": [
+"Bill Of Materials Inquiry",
+"Bill of Materials Inquiry"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_BIN": {
+"names": [
+"Bins"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_BOM": {
+"names": [
+"Bill of Materials"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_BONUS": {
+"names": [
+"Bonus"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_BONUSTYPE": {
+"names": [
+"Bonus Types"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_BULK_PROCESSING": {
+"names": [
+"Bulk Processing"
+],
+"sources": [
+"ice"
+]
+},
+"LIST_CALENDAR": {
+"names": [
+"Calendar"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CALL": {
+"names": [
+"Phone Calls"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CAMPAIGN": {
+"names": [
+"Marketing Campaigns",
+"Campaigns"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CAMPAIGNHISTORY": {
+"names": [
+"Campaign History"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CARDHOLDERAUTHENTICATION": {
+"names": [
+"Cardholder Authentications"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_CARDHOLDERAUTHEVENT": {
+"names": [
+"Cardholder Authentication Events"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_CASE": {
+"names": [
+"Cases",
+"Support Cases"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CASE_DUPLICATES": {
+"names": [
+"Duplicate Case Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_CATEGORY": {
+"names": [
+"Expense Categories",
+"Categories"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CERTIFICATES": {
+"names": [
+"Certificate Access"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_CHECKITEMAVAILABILITY": {
+"names": [
+"Check Item Availability"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CLASS": {
+"names": [
+"Classes",
+"Brand / Class"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_COLORTHEME": {
+"names": [
+"Color Themes"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_COMMISSIONRULES": {
+"names": [
+"Employee Commission Schedules/Plans"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_COMPANY": {
+"names": [
+"Companies",
+"Company Information"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_COMPANY_FEATURE_SETUP": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"LIST_COMPETITOR": {
+"names": [
+"Competitors"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_COMPONENTWHEREUSEDINQUIRY": {
+"names": [
+"Component Where Used",
+"Component Where Used Inquiry"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CONTACT": {
+"names": [
+"Contacts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CONTACTROLE": {
+"names": [
+"Contact Roles"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CONTACTSUBSIDIARYRELATION": {
+"names": [
+"Contact-Subsidiary Relationship"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_CONVERTLEAD": {
+"names": [
+"Lead Conversion"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_COSTEDBOMINQUIRY": {
+"names": [
+"Costed Bill Of Materials Inquiry",
+"Costed BOM Inquiry"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CRMGROUP": {
+"names": [
+"CRM Groups"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CRMMESSAGE": {
+"names": [
+"Track Messages",
+"CRM Messages"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CRMTEMPLATE": {
+"names": [
+"Marketing Template",
+"CRM Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CURRENCY": {
+"names": [
+"Currency",
+"Currencies"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CUSTJOB": {
+"names": [
+"Customers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CUSTPROFILE": {
+"names": [
+"Customer Profile"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_CUSTRECORDENTRY": {
+"names": [
+"Custom Record Entries"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_DEPARTMENT": {
+"names": [
+"Departments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_DISTRIBUTIONNETWORK": {
+"names": [
+"Distribution Network"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_EARLIEST_AVAILABILITY": {
+"names": [
+"Earliest Availability"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_EMAILTEMPLATE": {
+"names": [
+"Email Template",
+"Email Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_EMPLOYEE": {
+"names": [
+"Employees"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_EMPLOYEECHANGEREASON": {
+"names": [
+"Employee Change Reason"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEECHANGEREQUEST": {
+"names": [
+"Employee Change Request"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEECHANGETYPE": {
+"names": [
+"Employee Change Request Type"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEEEFFECTIVEDATING": {
+"names": [
+"Employee Effective Dating"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEESEPARATION": {
+"names": [
+"Termination Reasons"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEESSN": {
+"names": [
+"Employee Social Security Numbers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEE_ACCESS": {
+"names": [
+"Employee Access Tab"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEE_ADMINISTRATION": {
+"names": [
+"Employee Administration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEE_CONFIDENTIAL": {
+"names": [
+"Employee Confidential"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEE_PUBLIC": {
+"names": [
+"Employee Public"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EMPLOYEE_RECORD": {
+"names": [
+"Employee Record"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_EMPLOYEE_SELF": {
+"names": [
+"Employee Self"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ENTITYSUBSIDIARYRELATION": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"LIST_ENTITY_DUPLICATES": {
+"names": [
+"Duplicate Entity Management",
+"Entity Duplicates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_EVENT": {
+"names": [
+"Events"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_EXPENSEAMORTIZATIONRULE": {
+"names": [
+"Expense Amortization Rule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EXPENSEPLAN": {
+"names": [
+"Expense Amortization Plan"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_EXPORT": {
+"names": [
+"Export Lists"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_FAIRVALUEDIMENSION": {
+"names": [
+"Fair Value Dimension"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_FAIRVALUEFORMULA": {
+"names": [
+"Fair Value Formula"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_FAIRVALUEPRICE": {
+"names": [
+"Fair Value Price"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_FAXMESSAGE": {
+"names": [
+"Fax Messages"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_FAXTEMPLATE": {
+"names": [
+"Fax Template",
+"Fax Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_FILECABINET": {
+"names": [
+"Documents and Files"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_FINANCIAL_EXCEPTION_MGMT": {
+"names": [
+"Financial Exception Management"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_FIND": {
+"names": [
+"Perform Search"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_FINHISTORY": {
+"names": [
+"Financial History"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_FISCALCALENDAR": {
+"names": [
+"Fiscal Calendars"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_GENERAL_TOKEN": {
+"names": [
+"General Token"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_GENERICRESOURCE": {
+"names": [
+"Generic Resources"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_GIFT_CERTIFICATE": {
+"names": [
+"Gift Certificate",
+"Gift Certificates"
+],
+"sources": [
+"oracle-docs",
+"ice"
+]
+},
+"LIST_GLLINESAUDITLOG": {
+"names": [
+"Custom GL Lines Plug-in Audit Log"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_GLLINESAUDITLOGSEG": {
+"names": [
+"Custom GL Lines Plug-in Audit Log (Segments)"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_GLOBALINVTRELATIONSHIP": {
+"names": [
+"Global Inventory Relationship"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_GOVERNMENTISSUEDIDTYPE": {
+"names": [
+"Government-Issued ID Types"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_HCMJOB": {
+"names": [
+"HCMJob Management"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_HCMPOSITION": {
+"names": [
+"Positions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_HISTORY": {
+"names": [
+"Notes Tab",
+"History"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_IMPORTED_EMPLOYEE_EXPENSE": {
+"names": [
+"Imported Employee Expenses"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_INBOUNDSHIPMENT": {
+"names": [
+"Inbound Shipment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_INFOCATEGORY": {
+"names": [
+"Store Content Categories"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_INFOITEM": {
+"names": [
+"Store Content Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_INFOITEMFORM": {
+"names": [
+"Publish Forms"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_INSTALLMENT_PAYMENT_LINKS": {
+"names": [
+"Installment Payment Links"
+],
+"sources": [
+"ice"
+]
+},
+"LIST_INTEGRAPP": {
+"names": [
+"Integration Applications"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_INTERNALPUBLISH": {
+"names": [
+"Internal Publisher",
+"Internal Publishing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_INVCOSTTEMPLATE": {
+"names": [
+"Inventory Cost Template"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_INVENTORYSTATUS": {
+"names": [
+"Inventory Status"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ISSUE": {
+"names": [
+"Issues"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ITEM": {
+"names": [
+"Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_ITEMDEMANDPLAN": {
+"names": [
+"Item Demand Plan"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_ITEMPROCESSFAMILY": {
+"names": [
+"Item Process Family"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ITEMPROCESSGROUP": {
+"names": [
+"Item Process Group"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ITEMREVENUECATEGORY": {
+"names": [
+"Item Revenue Category"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ITEMSUPPLYPLAN": {
+"names": [
+"Item Supply Plan"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_ITEMTEMPLATE": {
+"names": [
+"Item Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_ITEM_COLLECTION": {
+"names": [
+"Item Collection"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ITEM_REVISION": {
+"names": [
+"Item Revisions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_JOB": {
+"names": [
+"Jobs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_JOBREQUISITION": {
+"names": [
+"HCMJob Requisitions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_KEYS": {
+"names": [
+"Key Access"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_KNOWLEDGEBASE": {
+"names": [
+"Knowledge Base"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_KUDOS": {
+"names": [
+"Kudos"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_LABORCOSTING": {
+"names": [
+"Labor Costing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_LOCATION": {
+"names": [
+"Locations",
+"Branch / Location"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MAILMERGE": {
+"names": [
+"Mail Merge"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MAILMESSAGE": {
+"names": [
+"Letter Messages",
+"Mail Messages"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MAILTEMPLATE": {
+"names": [
+"Letter Template",
+"Mail Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MASSUPDATES": {
+"names": [
+"Mass Updates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MATERIALREQUIREMENTSPLAN": {
+"names": [
+"Material Requirements Planning"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MEDIAITEMFOLDER": {
+"names": [
+"Media Folders"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_MEMDOC": {
+"names": [
+"Memorized Transactions",
+"Memorized Documents"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MERGEPROLONGTIMEOUT": {
+"names": [],
+"sources": [
+"observed"
+]
+},
+"LIST_MESSAGE_UNRESTRICTED": {
+"names": [
+"Messages for Analytics and REST"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_MFGCOSTTEMPLATE": {
+"names": [
+"Manufacturing Cost Template"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MFGROUTING": {
+"names": [
+"Manufacturing Routing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_MYROLES": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"LIST_NEWSITEM": {
+"names": [
+"News Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_NOTIFICATION": {
+"names": [
+"Notifications"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ONBOARDING_PLAN": {
+"names": [
+"Onboarding Plan"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_ORDERMANAGEDASHBOARD": {
+"names": [
+"Order Management Dashboard"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_ORDER_REALLOCATION": {
+"names": [
+"Commit Orders"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ORGANIZATIONVALUE": {
+"names": [
+"Organizational Value"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_OTHERNAME": {
+"names": [
+"Other Names"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_OTHER_ADDRESS": {
+"names": [
+"Other Address"
+],
+"sources": [
+"ice"
+]
+},
+"LIST_OUTBOUNDREQUEST": {
+"names": [
+"Outbound Request"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_OVERTIMEPOLICY": {
+"names": [
+"Overtime Policies"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_PARTNER": {
+"names": [
+"Partners"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PARTNERCOMMISSNRULES": {
+"names": [
+"Partner Commission Schedules/Plans"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PAYCHECK": {
+"names": [
+"Paychecks"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PAYMENT_CARD": {
+"names": [
+"Payment Card"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PAYMENT_CARD_TOKEN": {
+"names": [
+"Payment Card Token"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PAYMENT_INSTRUMENTS": {
+"names": [
+"Payment Instruments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PAYMETH": {
+"names": [
+"Payment Methods"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PAYROLLITEM": {
+"names": [
+"Payroll Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PA_RECORDS": {
+"names": [
+"Product Analytics Records"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_PDFMESSAGE": {
+"names": [
+"PDF Messages"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PDFTEMPLATE": {
+"names": [
+"PDF Template",
+"PDF Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PHASEDPROCESS": {
+"names": [
+"Phased Processes"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PICKDECOMPOSITION": {
+"names": [
+"Units for Pick Decomposition"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_PICKSTRATEGY": {
+"names": [
+"Pick Strategy"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PICKTASK": {
+"names": [
+"Pick Task"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PLANNEDREVENUE": {
+"names": [
+"Planned Revenue"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PLANNEDSTANDARDCOST": {
+"names": [
+"Planned Standard Cost"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PRESCATEGORY": {
+"names": [
+"Presentation Categories"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PRICEBOOK": {
+"names": [
+"Price Books"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PRICEPLAN": {
+"names": [
+"Price Plans"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PROJECTREVENUERULE": {
+"names": [
+"Project Revenue Rules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PROJECTTASK": {
+"names": [
+"Project Tasks"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PROJECTTEMPLATE": {
+"names": [
+"Project Templates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PROJECT_BUDGET": {
+"names": [
+"Project Budget"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_PROMOTIONCODE": {
+"names": [
+"Promotion",
+"Promotion Codes"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PUBLIC_TEMPLATE_CATEGORY": {
+"names": [
+"Public Template Category"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_PUBLISHSEARCH": {
+"names": [
+"Publish Search"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_QUANTITYPRICINGSCHEDULE": {
+"names": [
+"Quantity pricing Schedules",
+"Quantity Pricing Schedule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_REALLOCATE_ORDER_ITEM": {
+"names": [
+"Reallocate Order Item"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_RECOGNITIONEVENTTYPE": {
+"names": [
+"Custom Recognition Event Type"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_RECORDCUSTFIELD": {
+"names": [
+"Record Custom Field"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_RELATEDITEMS": {
+"names": [
+"Related Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_RESOURCE": {
+"names": [
+"Resource",
+"Resources"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_RESOURCEGROUP": {
+"names": [
+"Resource Groups"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVENUEELEMENT": {
+"names": [
+"Revenue Element"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVENUEPLAN": {
+"names": [
+"Revenue Recognition Plan"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVENUERECOGNITIONRULE": {
+"names": [
+"Revenue Recognition Rule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVRECFIELDMAPPING": {
+"names": [
+"Revenue Recognition Field Mapping"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVRECSCHEDULE": {
+"names": [
+"Revenue Recognition Schedules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVRECTREATMENT": {
+"names": [
+"Recognition Treatment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVRECTREATMENTRULE": {
+"names": [
+"Recognition Treatment Rule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_REVRECVSOE": {
+"names": [
+"Revenue Management VSOE"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_RSRCALLOCATION": {
+"names": [
+"Resource Allocations"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_RSRCALLOCATIONAPPRV": {
+"names": [
+"Resource Allocation Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_RSSFEED": {
+"names": [
+"Publish RSS Feeds"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SAASMETRIC": {
+"names": [
+"SaaS Metric"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_SALESCAMPAIGN": {
+"names": [
+"Sales Campaigns"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_SALESROLE": {
+"names": [
+"Sales Roles"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SCHEDULEMASSUPDATES": {
+"names": [
+"Schedule Mass Updates"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SCSNAPSHOT": {
+"names": [
+"Supply Chain Snapshot List",
+"SC Snapshots"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_SENTEMAIL": {
+"names": [
+"Sent Email"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SHIPITEM": {
+"names": [
+"Shipping Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_SHIPPARTPACKAGE": {
+"names": [
+"Shipping Partner Package"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SHIPPARTREGISTRATION": {
+"names": [
+"Shipping Partner Registration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SHIPPARTSHIPMENT": {
+"names": [
+"Shipping Partner Shipment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SHORTCUT": {
+"names": [
+"Shortcuts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SITEEMAILTEMPLATE": {
+"names": [
+"Web Store Email Template"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_STANDARDCOSTVERSION": {
+"names": [
+"Standard Cost Version"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_STORECATEGORY": {
+"names": [
+"Store Categories"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_STOREITEMLISTLA": {
+"names": [
+"Item/Category Layouts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_STORETAB": {
+"names": [
+"Store Tabs"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SUBSCRIPTION": {
+"names": [
+"Subscriptions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SUBSCRIPTIONCHANGEORDER": {
+"names": [
+"Subscription Change Orders"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SUBSCRIPTIONPLAN": {
+"names": [
+"Subscription Plan"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SUBSIDIARY": {
+"names": [
+"Subsidiaries"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SUPPLY_REALLOCATION": {
+"names": [
+"Allocate Orders",
+"Supply Reallocation"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_SYSTEMEMAILTEMPLATE": {
+"names": [
+"System Email Template"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_SYSTEMNOTES": {
+"names": [
+"System Notes for Analytics and REST"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_TABLEAU_WORKBOOK_EXPORT": {
+"names": [
+"Tableau Workbook Export"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_TALENT_ADMINISTRATION": {
+"names": [
+"Talent Administration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_TASK": {
+"names": [
+"Tasks"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_TAXDETAILSTAB": {
+"names": [
+"Tax Details Tab"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_TAXENGINESELECTION": {
+"names": [
+"Subsidiary Tax Registrations Tab"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_TAXITEM": {
+"names": [
+"Tax Records",
+"Tax Items"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_TAXSCHEDULE": {
+"names": [
+"Tax Schedules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_TEGATAACCOUNT": {
+"names": [
+"Tegata Accounts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_TEMPLATE_CATEGORY": {
+"names": [
+"Template Categories"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_TIMECODE": {
+"names": [
+"Time Codes"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_TIMEOFF": {
+"names": [
+"Time-Off"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_TIMEOFFADMIN": {
+"names": [
+"Time-Off Administration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_TRANNUMBERAUDITLOG": {
+"names": [
+"Access to transaction numbering audit log",
+"Transaction Number Audit Log"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_UNDELIVEREDEMAIL": {
+"names": [
+"Undelivered Emails"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_UNIT": {
+"names": [
+"Units"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_UPSELL": {
+"names": [
+"Upsell Assistant",
+"Upsell"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_UPSELLWIZARD": {
+"names": [
+"Upsell Wizard"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_USAGE": {
+"names": [
+"Usage"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_VENDOR": {
+"names": [
+"Vendors"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_VENDOR_ACH": {
+"names": [
+"Vendor Automated Clearing House"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"LIST_WBS": {
+"names": [
+"Work Breakdown Structure"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_WEBSITE": {
+"names": [
+"Website (External) publisher"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_WORKASSIGNMENT": {
+"names": [
+"Work Assignments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_WORKCALENDAR": {
+"names": [
+"Work Calendar"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"LIST_WORKPLACE": {
+"names": [
+"Workplaces"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"LIST_ZONE": {
+"names": [
+"Zone"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_ACCTPAY": {
+"names": [
+"Accounts Payable Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_ACCTREC": {
+"names": [
+"Accounts Receivable Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_BANK": {
+"names": [
+"Bank Account Registers",
+"Bank Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_COGS": {
+"names": [
+"Cost of Goods Sold Registers",
+"COGS Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_CREDCARD": {
+"names": [
+"Credit Card Registers",
+"Credit Card Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_DEFEREXPENSE": {
+"names": [
+"Deferred Expense Registers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_DEFERREVENUE": {
+"names": [
+"Deferred Revenue Registers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_EQUITY": {
+"names": [
+"Equity Registers",
+"Equity Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_EXPENSE": {
+"names": [
+"Expense Registers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_FIXEDASSET": {
+"names": [
+"Fixed Asset Registers",
+"Fixed Asset Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_INCOME": {
+"names": [
+"Income Registers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_LONGTERMLIAB": {
+"names": [
+"Long-Term Liability Registers",
+"Long Term Liability Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_NONPOSTING": {
+"names": [
+"Non-Posting Registers",
+"Non-Posting Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_OTHASSET": {
+"names": [
+"Other Asset Registers",
+"Other Asset Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_OTHCURRASSET": {
+"names": [
+"Other Current Asset Registers",
+"Other Current Asset Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_OTHCURRLIAB": {
+"names": [
+"Other Current Liability Registers",
+"Other Current Liability Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_OTHEXPENSE": {
+"names": [
+"Other Expense Registers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_OTHINCOME": {
+"names": [
+"Other Income Registers"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_PAYROLL": {
+"names": [
+"Run Payroll"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REGT_STAT": {
+"names": [
+"Statistical Account Registers",
+"Statistical Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REGT_UNBILLEDREC": {
+"names": [
+"Unbilled Receivable Registers",
+"Unbilled Receivable Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_1099": {
+"names": [
+"Form 1099"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_940": {
+"names": [
+"Form 940"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_941": {
+"names": [
+"Form 941"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_ACCOUNTDETAIL": {
+"names": [
+"Account Detail"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_AMORTIZATION": {
+"names": [
+"Amortization Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_ANALYTICS": {
+"names": [
+"SuiteAnalytics Workbook",
+"Analytics Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_AP": {
+"names": [
+"Accounts Payable",
+"Accounts Payable Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_AR": {
+"names": [
+"Accounts Receivable",
+"Accounts Receivable Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_AUTHPARTNERCOMMISSION": {
+"names": [
+"Partner Authorized Commission Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_BALANCESHEET": {
+"names": [
+"Balance Sheet"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_BOOKINGS": {
+"names": [
+"Sales Order Reports",
+"Bookings Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_BUDGET": {
+"names": [
+"Budget"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_CASHFLOW": {
+"names": [
+"Cash Flow Statement"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_COMMISSION": {
+"names": [
+"Commission Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_CONSOLIDATED_REPORTING": {
+"names": [
+"Consolidated Reporting"
+],
+"sources": [
+"oracle-docs"
+]
+},
+"REPO_CUSTOMIZATION": {
+"names": [
+"Report Customization"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_DEFERREDEXPENSE": {
+"names": [
+"Deferred Expense Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_EMAIL": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"REPO_FINANCIALS": {
+"names": [
+"Financial Statements",
+"Financial Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_GL": {
+"names": [
+"General Ledger",
+"General Ledger Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_GRANT_ACCESS": {
+"names": [
+"Granting access to Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_GSTSUMMARY": {
+"names": [
+"GST Summary Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_INTEGRATION": {
+"names": [
+"Integration"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_INVENTORY": {
+"names": [
+"Inventory",
+"Inventory Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_ISSUE": {
+"names": [
+"Issue Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_MARKETING": {
+"names": [
+"Marketing Campaign Reports",
+"Marketing Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_NONPOSTING": {
+"names": [
+"Sales Order Transaction Report",
+"Non-Posting Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_PANDL": {
+"names": [
+"Income Statement",
+"Profit & Loss"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_PARTNERCOMMISSION": {
+"names": [
+"Partner Commission Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYCHECKDETAIL": {
+"names": [
+"Payroll Check Register"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYROLL": {
+"names": [
+"Payroll Summary and Detail Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYROLLHIDEFINEMPINFO": {
+"names": [
+"Hide Employee Information on Financial Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYROLLHOURSEARNING": {
+"names": [
+"Payroll Hours and Earnings"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYROLLJOURNAL": {
+"names": [
+"Payroll Journal Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYROLLLIAB": {
+"names": [
+"Payroll Liability Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYROLLSTATEWITHHOLD": {
+"names": [
+"Payroll State Withholding"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PAYROLLW2": {
+"names": [
+"Form W-2"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PERIODENDFINANCIALS": {
+"names": [
+"Period End Financial Statements"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PROJECT_ACCOUNTING": {
+"names": [
+"Project Accounting"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PSTSUMMARY": {
+"names": [
+"PST Summary Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_PURCHASEORDER": {
+"names": [
+"Purchase Order Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_PURCHASES": {
+"names": [
+"Purchases",
+"Purchase Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_QUOTA": {
+"names": [
+"Quota Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_RECONCILE": {
+"names": [
+"Reconcile Reporting"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_REMINDEREMPLOYEE": {
+"names": [
+"Employee Reminders",
+"Reminder Employee"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_RETURNAUTH": {
+"names": [
+"Return Authorization Reports",
+"Return Auth. Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_REVREC": {
+"names": [
+"Revenue Recognition Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_RSRCALLOCATION": {
+"names": [
+"Resource Allocation Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_SALES": {
+"names": [
+"Sales",
+"Sales Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_SALESORDER": {
+"names": [
+"Sales Order Fulfillment Reports",
+"Sales Order Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_SALES_PARTNER": {
+"names": [
+"Sales By Partner",
+"Sales Partner Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_SALES_PROMO": {
+"names": [
+"Sales By Promotion Code",
+"Sales By Promotion",
+"Sales Promo Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_SCHEDULE": {
+"names": [
+"Report Scheduling"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_SFA": {
+"names": [
+"Sales Force Automation",
+"SFA Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_SNAPSHOTCASE": {
+"names": [
+"Support Case Snapshot/Reminders"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_SNAPSHOTLEAD": {
+"names": [
+"Lead Snapshot/Reminders",
+"Snapshot Lead Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_SUPPORT": {
+"names": [
+"Support"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_TAX": {
+"names": [
+"Tax",
+"Tax Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_TAXREPORTS": {
+"names": [
+"Tax Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_TIME": {
+"names": [
+"Time Tracking",
+"Time Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_TRAN": {
+"names": [
+"Transaction Detail",
+"Transaction Reports"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_TRIALBALANCE": {
+"names": [
+"Trial Balance"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"REPO_UNBILLED": {
+"names": [
+"Accounts Receivable Un-Billed"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_W4": {
+"names": [
+"Form W4"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_WEBSITE": {
+"names": [
+"Website Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_WEBSTORE": {
+"names": [
+"Web Store Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"REPO_WORKFORCEANALYTICS": {
+"names": [
+"Workforce Analytics"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_ADJUSTMENTJOURNAL": {
+"names": [
+"Currency Adjustment Journal"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_ALLOCSCHEDULE": {
+"names": [
+"Create Allocation Schedules",
+"Allocation Schedule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_AMENDW4": {
+"names": [
+"Amend W-4"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_APPROVECOMMISSN": {
+"names": [
+"Employee Commission Transaction Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_APPROVEDD": {
+"names": [
+"Approve Direct Deposit"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_APPROVEEFT": {
+"names": [
+"Approve EFT"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_APPROVEPARTNERCOMM": {
+"names": [
+"Partner Commission Transaction Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_APPROVEVP": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_AUDIT": {
+"names": [
+"Audit Trail",
+"Transaction Audit"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_AUTO_CASH": {
+"names": [
+"Automated Cash Application",
+"Auto Cash"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_BALANCEOVERVIEW": {
+"names": [
+"Balance Overview"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_BALJRNAL": {
+"names": [
+"Balancing Journals"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_BILLPAY_APPROVE": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_BILLPAY_STATUS": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_BINTRNFR": {
+"names": [
+"Bin Transfer"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_BINWKSHT": {
+"names": [
+"Bin Putaway Worksheet",
+"Bin Worksheet"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_BLANKORD": {
+"names": [
+"Blanket Purchase Order"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_BLANKORDAPPRV": {
+"names": [
+"Blanket Purchase Order Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_BUDGET": {
+"names": [
+"Set Up Budgets"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_BUILD": {
+"names": [
+"Build Assemblies",
+"Assembly Build"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CARDCHRG": {
+"names": [
+"Credit Card",
+"Credit Card Charge"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CARDHOLDERAUTHENTICATION": {
+"names": [
+"Cardholder Authentication"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_CARDHOLDERAUTHEVENT": {
+"names": [
+"Cardholder Authentication Event"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_CARDRFND": {
+"names": [
+"Credit Card Refund"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CASHRFND": {
+"names": [
+"Cash Sale Refund"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CASHSALE": {
+"names": [
+"Cash Sale"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CHARGE": {
+"names": [
+"Charge"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_CHARGERULE": {
+"names": [
+"Charge Rule"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_CHECK": {
+"names": [
+"Check"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CLEARHOLD": {
+"names": [
+"Override Payment Hold"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_COMMISSN": {
+"names": [
+"Employee Commission Transaction"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_COMMITPAYROLL": {
+"names": [
+"Commit Payroll"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_COPY_BUDGET": {
+"names": [
+"Copy Budgets"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_CREATEINVCOUNT": {
+"names": [
+"Create Inventory Counts",
+"Create Inventory Count"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CUSTAUTH": {
+"names": [
+"Customer Payment Authorization"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_CUSTCHRG": {
+"names": [
+"Statement Charge"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_CUSTCRED": {
+"names": [
+"Credit Memo"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CUSTDEP": {
+"names": [
+"Customer Deposit"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CUSTINVC": {
+"names": [
+"Invoice",
+"Customer Invoice"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CUSTINVCAPPRV": {
+"names": [
+"Invoice Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CUSTPYMT": {
+"names": [
+"Customer Payment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_CUSTRFND": {
+"names": [
+"Customer Refund"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_DEPAPPL": {
+"names": [
+"Deposit Application"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_DEPOSIT": {
+"names": [
+"Deposit"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_EDITBANKINGINFO": {
+"names": [
+"Personal Banking Information"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_EDITPROFILE": {
+"names": [
+"Edit Profile"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_ESTIMATE": {
+"names": [
+"Estimate",
+"Estimate / Quote"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_ESTIMATEDCOSTOVERRIDE": {
+"names": [
+"Override Estimated Cost on Transactions"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_EXPREPT": {
+"names": [
+"Expense Report"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_FFTREQ": {
+"names": [
+"Fulfillment Request"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_FINCHRG": {
+"names": [
+"Finance Charge"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_FIND": {
+"names": [
+"Find Transaction"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_FORECAST": {
+"names": [
+"Edit Forecast"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_FXREVAL": {
+"names": [
+"Currency Revaluation"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_GATEWAYNOTIFICATION": {
+"names": [
+"Gateway Notification"
+],
+"sources": [
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_GENERATECHARGES": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_GST_REFUND": {
+"names": [
+"Process GST Refund"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_IMPORTOLBFILE": {
+"names": [
+"Import Online Banking File",
+"Import OLB File"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_INTERCOADJ": {
+"names": [
+"Intercompany Adjustments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_INVADJST": {
+"names": [
+"Adjust Inventory"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_INVCOUNT": {
+"names": [
+"Count Inventory"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_INVDISTR": {
+"names": [
+"Distribute Inventory"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_INVREVAL": {
+"names": [
+"Revalue Inventory Cost",
+"Inventory Revaluation"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_INVTRNFR": {
+"names": [
+"Transfer Inventory",
+"Inventory Transfer"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_INVWKSHT": {
+"names": [
+"Adjust Inventory Worksheet",
+"Inventory Worksheet"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_ITEMRCPT": {
+"names": [
+"Item Receipt"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_ITEMSHIP": {
+"names": [
+"Item Fulfillment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_JOURNAL": {
+"names": [
+"Make Journal Entry",
+"Journal Entry"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_JOURNALAPPRV": {
+"names": [
+"Journal Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_LIABPYMT": {
+"names": [
+"Payroll Liability Payments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_MANAGEPAYROLL": {
+"names": [
+"Manage Payroll"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_MATCHING_RULES": {
+"names": [
+"Matching Rules for Online Banking",
+"Matching Rules"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_MGRFORECAST": {
+"names": [
+"Edit Manager Forecast"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_NETTINGSETTLEMENTAPPRV": {
+"names": [
+"Netting Settlement Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_NETTSTLM": {
+"names": [
+"Netting Settlement"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_OPENBAL": {
+"names": [
+"Enter Opening Balances",
+"Opening Balance"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_OPPRTNTY": {
+"names": [
+"Opportunity"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_ORDERRESERVATION": {
+"names": [
+"Order Reservation"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_ORDRESV": {
+"names": [
+"Order Reservation"
+],
+"sources": [
+"ice"
+]
+},
+"TRAN_ORDRESVAPPRV": {
+"names": [
+"Approve Order Reservation",
+"Order Reservation Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_OWNTRNSF": {
+"names": [
+"Ownership Transfer"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PARTNERCOMMISSN": {
+"names": [
+"Partner Commission Transaction"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_PAYCHECK": {
+"names": [
+"Individual Paycheck"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_PAYMENTAUDIT": {
+"names": [
+"Access Payment Audit Log",
+"Payment Audit"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PAYMENTEVENT": {
+"names": [
+"View Payment Events",
+"Payment Event"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PAYMENTRESULTPREVIEW": {
+"names": [
+"View Payment Result Previews"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_PAYROLLRUN": {
+"names": [
+"Process Payroll"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_PCHKJRNL": {
+"names": [
+"Paycheck Journal"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_PEJRNL": {
+"names": [
+"Period End Journals"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_POSTPERIODS": {
+"names": [
+"Posting Period on Transactions",
+"Post Periods"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_POSTVENDORBILLVARIANCE": {
+"names": [
+"Post Vendor Bill Variances",
+"Post Vendor Bill Variance"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PRICELIST": {
+"names": [
+"Generate Price Lists",
+"Price List"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PRINT": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_PRINTCHECKSFORMS": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_PRINTSHIPMENTDOCS": {
+"names": [
+"Print Shipment Documents"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_PROJECT_IC_CHARGE_REQUEST": {
+"names": [
+"Project Intercompany Cross Charge Request"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_PURCHCON": {
+"names": [
+"Purchase Contract"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PURCHCONAPPRV": {
+"names": [
+"Purchase Contract Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PURCHORD": {
+"names": [
+"Purchase Order"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PURCHORDBILL": {
+"names": [
+"Bill Purchase Orders"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PURCHORDRECEIVE": {
+"names": [
+"Receive Order"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PURCHREQ": {
+"names": [
+"Requisition"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_PURCHREQAPPRV": {
+"names": [
+"Requisition Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_QUOTA": {
+"names": [
+"Establish Quotas"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_RECEIVEINBOUND": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_RECOG_GIFTCERT_INCOME": {
+"names": [
+"Recognize Gift Certificate Income",
+"Recognize Gift Cert Income"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_RECONCILE": {
+"names": [
+"Reconcile"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_REVARRNG": {
+"names": [
+"Revenue Arrangement"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_REVARRNGAPPRV": {
+"names": [
+"Revenue Arrangement Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_REVCOMM": {
+"names": [
+"Revenue Commitment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_REVCOMRV": {
+"names": [
+"Revenue Commitment Reversal"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_REVCONTR": {
+"names": [
+"Revenue Contracts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_RFQ": {
+"names": [
+"Request For Quote",
+"Request for Quote"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_RTNAUTH": {
+"names": [
+"Return Authorization"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_RTNAUTHAPPRV": {
+"names": [
+"Return Auth. Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_RTNAUTHCREDIT": {
+"names": [
+"Refund Returns",
+"Return Auth. Credit"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_RTNAUTHRECEIVE": {
+"names": [
+"Receive Returns",
+"Return Auth. Receive"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_RTNAUTHREVERSEREVCOMMIT": {
+"names": [
+"Generate Revenue Commitment Reversals"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_SALESORD": {
+"names": [
+"Sales Order"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_SALESORDAPPRV": {
+"names": [
+"Sales Order Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_SALESORDCOMMITREVENUE": {
+"names": [
+"Generate Revenue Commitment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_SALESORDFULFILL": {
+"names": [
+"Fulfill Orders"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_SALESORDINVOICE": {
+"names": [
+"Invoice Sales Orders"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_SALESORDREVENUECONTRACT": {
+"names": [
+"Generate Single Order Revenue Contracts"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_STATCHNG": {
+"names": [
+"Inventory Status Change"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_STATEMENT": {
+"names": [
+"Generate Statements",
+"Statement"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_STATUSDD": {
+"names": [
+"Direct Deposit Status"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_STATUSEFT": {
+"names": [
+"EFT Status"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_STATUSVP": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_STPICKUP": {
+"names": [
+"Store Pickup Fulfillment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_SYSJRNL": {
+"names": [
+"System Journal"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_TAXLIAB": {
+"names": [
+"Tax Liability Payment",
+"Tax Liability"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_TAXPYMT": {
+"names": [
+"Pay Sales Tax"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_TEGPYBL": {
+"names": [
+"Tegata Payable"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_TEGRCVBL": {
+"names": [
+"Tegata Receivable"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_TIMEBILL": {
+"names": [
+"Track Time",
+"Time Billing"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_TIMECALC": {
+"names": [
+"Calculate Time"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_TIMEPOST": {
+"names": [
+"Post Time"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_TIMER": {
+"names": [
+"Timer"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_TRANSFER": {
+"names": [
+"Transfer Funds"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_TRNFRORD": {
+"names": [
+"Transfer Order"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_TRNFRORDAPPRV": {
+"names": [
+"Transfer Order Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_UNBUILD": {
+"names": [
+"Unbuild Assemblies",
+"Unbuild"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDAUTH": {
+"names": [
+"Vendor Return Authorization",
+"Vendor Authorization"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDAUTHAPPRV": {
+"names": [
+"Vendor Return Auth. Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDAUTHCREDIT": {
+"names": [
+"Credit Returns",
+"Vendor Return Authorization"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDAUTHRETURN": {
+"names": [
+"Vendor Returns"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDBILL": {
+"names": [
+"Bills",
+"Vendor Bill"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDBILLAPPRV": {
+"names": [
+"Vendor Bill Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDCRED": {
+"names": [
+"Enter Vendor Credits"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDPYMT": {
+"names": [
+"Pay Bills"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDPYMTAPPRV": {
+"names": [
+"Vendor Payment Approval"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VENDRFQ": {
+"names": [
+"Vendor Request For Quote",
+"Vendor RFQ"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VPREP": {
+"names": [
+"Vendor Prepayment"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VPREPAPP": {
+"names": [
+"Vendor Prepayment Application"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_VPREPAPPRV": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_WAVE": {
+"names": [
+"Wave"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_WOCLOSE": {
+"names": [
+"Work Order Close",
+"WO Close"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WOCOMPL": {
+"names": [
+"Work Order Completion",
+"WO Completion"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WOISSUE": {
+"names": [
+"Work Order Issue",
+"WO Issue"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORD": {
+"names": [
+"Work Order"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORDBUILD": {
+"names": [
+"Build Work Orders",
+"Work Order Build"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORDCLOSE": {
+"names": [
+"Close Work Orders",
+"Work Order Close"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORDCOMPLETE": {
+"names": [
+"Enter Completions",
+"Work Order Complete"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORDISSUE": {
+"names": [
+"Issue Components",
+"Work Order Issue"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORDMARKBUILT": {
+"names": [
+"Mark Work Orders Built"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORDMARKFIRMED": {
+"names": [
+"Mark Work Orders Firmed"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_WORKORDMARKRELEASED": {
+"names": [
+"Mark Work Orders Released"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2",
+"ice"
+]
+},
+"TRAN_XCHGJRNL": {
+"names": [
+"Cross Charge Journal"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+},
+"TRAN_XMLDETAIL": {
+"names": [],
+"sources": [
+"cli-2025.2"
+]
+},
+"TRAN_YTDADJST": {
+"names": [
+"Enter Year-To-Date Payroll Adjustments"
+],
+"sources": [
+"oracle-docs",
+"cli-2025.2"
+]
+}
+}
+}

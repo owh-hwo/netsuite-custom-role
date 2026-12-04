@@ -1,0 +1,24 @@
+{
+  "scriptid": "customrole_ap_officer",
+  "name": "A/P Officer",
+  "parentrolescriptid": "AP_CLERK",
+  "centertype": "ACCOUNTCENTER",
+  "employeerestriction": "NONE",
+  "permissions": {
+    "TRAN_VENDBILL": "FULL",
+    "TRAN_VENDPYMT": "FULL",
+    "TRAN_VENDBILLAPPRV": "EDIT",
+    "LIST_VENDOR": "EDIT",
+    "LIST_ACCOUNT": "VIEW",
+    "LIST_FIND": "VIEW",
+    "LIST_EXPORT": "CREATE",
+    "REPO_AP": "VIEW",
+    "[scriptid=customrecord_ice_budget]": "VIEW"
+  },
+  "recordrestrictions": [
+    {"segment": "DEPARTMENT", "restriction": "OWNONLY"}
+  ],
+  "extra": {
+    "custrecord_scm_enable_cpn_on_role": "F"
+  }
+}
